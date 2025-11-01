@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarePlus - Doctors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar glass">
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="logo">🩺</span>
+        <span class="brand-name">CarePlus</span>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="#" id="logoutLink" class="btn btn-outline">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container mt-xl">
+    <div class="card glass">
+      <div class="card-head">
+        <h2>Find a doctor</h2>
+        <div class="filters">
+          <select id="filterSpecialty"></select>
+          <select id="filterAvailability">
+            <option value="">Any day</option>
+            <option>Today</option>
+            <option>Tomorrow</option>
+            <option>Next 7 days</option>
+          </select>
+          <input type="text" id="filterSearch" placeholder="Search by name" />
+        </div>
+      </div>
+      <div id="doctorsList" class="grid three"></div>
+    </div>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content glass">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <span class="logo">🩺</span>
+        <span class="brand-name">CarePlus</span>
+      </div>
+      <p>© <span id="year"></span> CarePlus Health. All rights reserved.</p>
+      <div class="socials">
+        <a>Twitter</a>
+        <a>Instagram</a>
+        <a>LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/app.js"></script>
+  <script>
+    App.initDoctorsPage();
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

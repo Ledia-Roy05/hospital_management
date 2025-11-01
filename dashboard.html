@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarePlus - Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar glass">
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="logo">🩺</span>
+        <span class="brand-name">CarePlus</span>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="#" id="logoutLink" class="btn btn-outline">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container mt-xl">
+    <div class="grid two-66">
+      <section>
+        <h2>Welcome, <span id="userName"></span></h2>
+        <p class="muted">Manage your upcoming appointments and explore specialists.</p>
+
+        <div class="card glass mt-md">
+          <div class="card-head">
+            <h3>Your upcoming appointments</h3>
+            <a href="doctors.html" class="btn btn-sm btn-primary">Book new</a>
+          </div>
+          <div id="upcomingList" class="list"></div>
+        </div>
+
+        <div class="card glass mt-md">
+          <div class="card-head">
+            <h3>Appointment history</h3>
+          </div>
+          <div id="historyList" class="list"></div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card glass sticky">
+          <h3>Quick book</h3>
+          <p class="muted">Pick a specialty to see available doctors.</p>
+          <select id="quickSpecialty"></select>
+          <a class="btn btn-primary mt-sm" id="quickGo">Find doctors</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <span class="logo">🩺</span>
+        <span class="brand-name">CarePlus</span>
+      </div>
+      <p>© <span id="year"></span> CarePlus Health. All rights reserved.</p>
+      <div class="socials">
+        <a>Twitter</a>
+        <a>Instagram</a>
+        <a>LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/app.js"></script>
+  <script>
+    App.initDashboard();
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

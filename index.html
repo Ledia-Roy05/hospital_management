@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarePlus Hospital - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar glass">
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="logo">🩺</span>
+        <span class="brand-name">CarePlus</span>
+      </div>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="login.html">Login</a>
+        <a href="register.html" class="btn btn-outline">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Expert care, made simple</h1>
+        <p>Book appointments with top doctors, view your dashboard, and manage your health journey—all in one place.</p>
+        <div class="cta">
+          <a href="register.html" class="btn btn-primary">Get Started</a>
+          <a href="login.html" class="btn btn-ghost">I already have an account</a>
+        </div>
+        <div class="trust">
+          <div>
+            <h3>200+</h3>
+            <p>Specialists</p>
+          </div>
+          <div>
+            <h3>15k+</h3>
+            <p>Happy Patients</p>
+          </div>
+          <div>
+            <h3>24/7</h3>
+            <p>Support</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="card glass">
+          <h4>Next available</h4>
+          <div class="doc-item">
+            <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464?q=80&w=400&auto=format&fit=crop" alt="Doctor" />
+            <div>
+              <p class="doc-name">Dr. Amelia Hart</p>
+              <p class="doc-spec">Cardiologist • 12 yrs</p>
+            </div>
+            <span class="badge">Today</span>
+          </div>
+          <div class="divider"></div>
+          <div class="doc-item">
+            <img src="https://images.unsplash.com/photo-1550831107-14b6f6f3112f?q=80&w=400&auto=format&fit=crop" alt="Doctor" />
+            <div>
+              <p class="doc-name">Dr. Naveen Iyer</p>
+              <p class="doc-spec">Dermatologist • 9 yrs</p>
+            </div>
+            <span class="badge">Tomorrow</span>
+          </div>
+        </div>
+        <div class="floating-badge">Fast • Safe • Reliable</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features container">
+    <h2 class="section-title">Everything you need</h2>
+    <div class="grid features-grid">
+      <div class="feature-card glass">
+        <div class="icon">📅</div>
+        <h3>Book Appointments</h3>
+        <p>Find doctors by specialty and availability, then book in seconds.</p>
+      </div>
+      <div class="feature-card glass">
+        <div class="icon">👨‍⚕️</div>
+        <h3>Doctor Profiles</h3>
+        <p>See detailed profiles, experience, ratings, and fees before booking.</p>
+      </div>
+      <div class="feature-card glass">
+        <div class="icon">📊</div>
+        <h3>Personal Dashboard</h3>
+        <p>Track your upcoming and past appointments and manage your profile.</p>
+      </div>
+      <div class="feature-card glass">
+        <div class="icon">🔒</div>
+        <h3>Secure & Private</h3>
+        <p>All your data is stored locally on your device using encryption.</p>
+      </div>
+    </div>
+    <div class="center mt-lg">
+      <a href="register.html" class="btn btn-primary">Create a free account</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <span class="logo">🩺</span>
+        <span class="brand-name">CarePlus</span>
+      </div>
+      <p>© <span id="year"></span> CarePlus Health. All rights reserved.</p>
+      <div class="socials">
+        <a>Twitter</a>
+        <a>Instagram</a>
+        <a>LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/app.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

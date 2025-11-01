@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarePlus - Register</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-body">
+  <div class="auth-wrapper">
+    <div class="auth-card glass">
+      <div class="brand center mb-sm">
+        <span class="logo">🩺</span>
+        <span class="brand-name">CarePlus</span>
+      </div>
+      <h1 class="center">Create your account</h1>
+      <p class="muted center">It only takes a minute</p>
+      <form id="registerForm" class="form mt-md">
+        <div class="grid two">
+          <label>First name
+            <input type="text" id="regFirstName" placeholder="Amelia" required />
+          </label>
+          <label>Last name
+            <input type="text" id="regLastName" placeholder="Hart" required />
+          </label>
+        </div>
+        <label>Email
+          <input type="email" id="regEmail" placeholder="you@example.com" required />
+        </label>
+        <label>Password
+          <input type="password" id="regPassword" placeholder="Create a strong password" required minlength="6" />
+        </label>
+        <button type="submit" class="btn btn-primary full">Create account</button>
+      </form>
+      <p class="center mt-sm">Already have an account? <a href="login.html">Login</a></p>
+    </div>
+  </div>
+  <script src="scripts/app.js"></script>
+  <script>
+    App.initAuthPages('register');
+  </script>
+</body>
+</html>
